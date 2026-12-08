@@ -50,7 +50,7 @@ export async function runCoach(opts: CoachHandlerOptions): Promise<HarnessResult
       ? [...opts.images, { type: "text" as const, text: opts.message || "" }]
       : opts.message;
   return runHarness({
-    model: opts.model ?? "claude-opus-4-7",
+    model: opts.model ?? "claude-opus-5-5",
     system,
     userMessage,
     tools: COACH_TOOLS,

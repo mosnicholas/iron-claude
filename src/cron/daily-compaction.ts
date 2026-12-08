@@ -26,7 +26,7 @@ import {
 import { getToday, getTimezone } from "../utils/date.js";
 import { runCronTask, type CronResult } from "./runner.js";
 
-const SUMMARY_MODEL = "claude-haiku-4-5";
+const SUMMARY_MODEL = "claude-haiku-5-5";
 const SUMMARY_PATH = "state/conversation-summary.md";
 const TRANSCRIPT_DIR = "transcripts";
 
@@ -137,6 +137,9 @@ Rules:
   const response = await client.messages.create({
     model: SUMMARY_MODEL,
     max_tokens: 1500,
+    // Haiku 5.5 thinks by default; a short summary doesn't need it, and
+    // thinking tokens would count against the 1500-token cap.
+    thinking: { type: "disabled" },
     system,
     messages: [{ role: "user", content: userMessage }],
   });

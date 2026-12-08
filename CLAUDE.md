@@ -75,7 +75,7 @@ To add a new scenario test, use the existing pattern:
 - Add fixtures to `tests/scenarios/fixtures.ts` if needed
 - Use `setupTestRepo()` from `tests/scenarios/setup.ts` to create isolated repos
 - Assert on file side effects using helpers from `tests/scenarios/assertions.ts`
-- Use `createCoachAgent({ repoPath, model: "claude-haiku-4-5", maxTurns: 15 })` for the agent
+- Use `createCoachAgent({ repoPath, model: "claude-haiku-5-5", maxTurns: 15 })` for the agent
 
 ### Local Development
 - Run `npm run dev` for local development
