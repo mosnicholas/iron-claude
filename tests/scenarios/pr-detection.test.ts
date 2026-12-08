@@ -34,7 +34,7 @@ describeWithApi("Scenario: PR Detection", () => {
       repo = setupTestRepo();
 
       const agent = createCoachAgentV2({
-        model: "claude-haiku-4-5",
+        model: "claude-haiku-5-5",
 
         repoPath: repo.repoPath,
       });
@@ -67,7 +67,7 @@ describeWithApi("Scenario: PR Detection", () => {
       repo = setupTestRepo();
 
       const agent = createCoachAgentV2({
-        model: "claude-haiku-4-5",
+        model: "claude-haiku-5-5",
 
         repoPath: repo.repoPath,
       });

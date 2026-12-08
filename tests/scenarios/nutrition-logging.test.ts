@@ -37,7 +37,7 @@ describeWithApi("Scenario: Nutrition Logging", () => {
       repo = setupTestRepo();
 
       const agent = createCoachAgentV2({
-        model: "claude-haiku-4-5",
+        model: "claude-haiku-5-5",
         repoPath: repo.repoPath,
       });
 
@@ -85,7 +85,7 @@ describeWithApi("Scenario: Nutrition Logging", () => {
       repo = setupTestRepo();
 
       const agent = createCoachAgentV2({
-        model: "claude-haiku-4-5",
+        model: "claude-haiku-5-5",
         repoPath: repo.repoPath,
       });
 

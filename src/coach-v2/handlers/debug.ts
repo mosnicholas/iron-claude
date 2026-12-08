@@ -28,7 +28,7 @@ export async function runDebug(opts: DebugHandlerOptions): Promise<HarnessResult
     { type: "text", text: DEBUG_BASE_PROMPT, cache_control: { type: "ephemeral" } },
   ];
   return runHarness({
-    model: opts.model ?? "claude-opus-4-7",
+    model: opts.model ?? "claude-opus-5-5",
     system,
     userMessage: opts.message,
     tools: DEBUG_TOOLSET,

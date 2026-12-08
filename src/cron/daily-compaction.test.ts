@@ -87,7 +87,7 @@ describe("daily-compaction / summarizeTranscript", () => {
       system: string;
       messages: { role: string; content: string }[];
     };
-    expect(call.model).toBe("claude-haiku-4-5");
+    expect(call.model).toBe("claude-haiku-5-5");
     expect(call.system).toContain("coaching memory compactor");
     expect(call.messages[0].content).toContain("2026-05-06");
     expect(call.messages[0].content).toContain("First set goblet");
